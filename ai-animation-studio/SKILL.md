@@ -31,3 +31,18 @@ Read only the relevant guides as work reaches each stage.
 - [Quality control](quality-control/guide.md) for checking the requested artifact.
 
 When something changes, revisit only dependent shots. Report what was created, where to find it, what was verified and any material limitations.
+
+## Motion planning and reference-driven production
+
+For camera-sensitive shots use a lightweight moving layout before spending generation credits. Reuse an existing board or shot list. Use the requested backend and skip irrelevant steps.
+
+- [Reference analysis](reference-analyzer/guide.md) to sample supplied footage and measure cuts.
+- [Style extraction](style-extractor/guide.md) to separate measurable targets from visual estimates.
+- [Reference bank](reference-bank/guide.md) to store or retrieve a look for a project.
+- [Timeline direction](timeline-director/guide.md) to schedule movement, dialogue and pauses in scene JSON.
+- [Three.js previs](threejs-previs/guide.md) to block a moving camera and objects in 3D.
+- [Animatic engine](animatic-engine/guide.md) to render an offline scrubber and MP4 from that scene.
+- [Scene to prompt](scene-to-prompt/guide.md) to convert the same timeline to timed generation instructions.
+- [Higgsfield MCP](higgsfield-mcp/guide.md) when the user chooses that service.
+
+For a complete local example use [the sample scene](timeline-director/example.json) and the commands in the animatic guide. Preserve the selected style, scene and prompt together so a camera change can be propagated without rewriting the story.

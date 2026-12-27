@@ -1,0 +1,17 @@
+{
+  "fps": 24,
+  "style": "Ochre stone towers in cool twilight, amber courier beacon, soft haze",
+  "shots": [
+    {
+      "id": "S01", "frames": 72,
+      "camera": {"from":[6,4,11], "to":[2,2.8,8], "target":[0,1.7,0], "fov":40, "move":"Descend and push towards the gap between towers"},
+      "objects": [
+        {"name":"West tower","from":[-3,1,0],"size":[2,4,2],"color":"#bf8456"},
+        {"name":"East tower","from":[3,1,0],"size":[2,4,2],"color":"#926548"},
+        {"name":"Courtyard","from":[0,-1.3,0],"size":[13,0.5,9],"color":"#466272"},
+        {"name":"Courier drone","from":[-1.5,3.8,1],"to":[1,1.4,1],"size":[1,0.4,0.6],"color":"#ffc351"}
+      ],
+      "cues":[[0,48,"Drone descends between towers. Rotor hum grows."],[48,72,"Drone approaches the east tower. No dialogue."]]
+    }
+  ]
+}

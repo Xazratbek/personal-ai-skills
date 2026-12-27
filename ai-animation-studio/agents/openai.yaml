@@ -1,0 +1,4 @@
+interface:
+  display_name: "AI Animation Studio"
+  short_description: "Plan, produce and check consistent animated shots"
+  default_prompt: "Use $ai-animation-studio to turn my idea into a short animated film."

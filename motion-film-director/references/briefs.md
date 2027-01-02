@@ -40,6 +40,19 @@ Examples of useful comments:
 * "Almost half of the portrait frame is empty ground. Let the product fill the width."
 * "Both products use the same tilt and the same moves. Let the camera path differ from scene to scene."
 
+## The stranger
+
+Use a person, or a fresh agent that gets the frames and this prompt and nothing else. No brief, no caption, no product name, no hint about what is good or bad in the film.
+
+> Here are frames of a short video, in order, with their seconds. There is no sound. You have never heard of the people who made it. Answer from the frames only, and write "the film does not say" where that is true.
+> 1. What is the film about? At which second did you know?
+> 2. What is being sold, by whom, and for whom?
+> 3. What does the buyer get, and what does it cost?
+> 4. What happens if I do what the last frame asks?
+> 5. Which words confused you, or could belong to somebody else?
+
+The film passes when answers 1 to 4 match the brief. The answer to 1 comes by second 3, the others may come later. Free things and films without a price skip the cost. Do not explain the film and ask again: the next viewer gets no explanation either. Repair the words and take a new stranger.
+
 ## Honest reports
 
 Ask for these lines in every report: what was measured, what only a person can judge, what was not tried, and what the numbers do not prove. A single strong example is not proof of a format.

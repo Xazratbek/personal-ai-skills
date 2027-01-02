@@ -2,11 +2,24 @@
 
 Each rule comes from a real frame that was rejected and then fixed. Use the list as a checklist in every round.
 
+## A stranger understands it
+
+Check this before beauty, motion and sound. In one batch of nine finished reels that had passed every other check, five never named on screen what they sold. Their maker knew, so the maker did not notice.
+
+With the sound off, and with no help from the caption or the profile:
+
+* By second 3 the screen names the thing that is sold, in the buyer's words: "a launch video for your app", not "see the difference".
+* Every line makes sense alone. Somebody who starts watching in the middle can follow it.
+* Words inside an example product cannot be mistaken for the maker's own promise. Keep the maker's words outside the example screen, in one fixed style, and label the example.
+* The end says what the buyer gets, the price if there is one, and what the next step brings: "Comment VIDEO and I send you the price list", not "Comment VIDEO".
+
+A telling that works: plain whole sentences, one thought at a time, and the picture proves each sentence. Then the price, then the next step.
+
 ## The first second
 
 * The real product is on screen from frame 0, and at least one plane is sharp. An opening that is all blur looks like a mistake.
 * Something unexpected happens before 1.0 s. Two that work: start in macro inside the interface and pull out, or let the page fall and stand the words up behind it.
-* Before and after is the strongest promo shape. A dull screenshot becomes a film within two seconds. Repeat it three times, and make each jump bigger than the last.
+* Before and after is a strong shape when the screen says before and after what: "Your page today", "The same page as a video". The bare words BEFORE and AFTER tell a stranger nothing. Make each following jump bigger than the last.
 
 ## Space and light
 
@@ -23,6 +36,7 @@ Each rule comes from a real frame that was rejected and then fixed. Use the list
 * Letters in space are thin card with a soft contact shadow. Visible grey sides look like old word art.
 * While it is read, a line stays within a few degrees of upright. More perspective than that looks like italics.
 * Load every font before you measure text, and measure the real glyph lines.
+* Check lines that bounce in at the furthest point of the bounce, not at rest. A large word that overshoots can cover the line above it for a few frames.
 
 ## Movement
 
@@ -41,12 +55,15 @@ Each rule comes from a real frame that was rejected and then fixed. Use the list
 * Put a moment of near silence right before the biggest hit, and let the music drop on that hit.
 * The hit needs body between about 250 Hz and a few kHz. A phone speaker does not play the low end.
 * Use real materials for real events: wood, card, paper, a hand. A carpet of whooshes sounds like a template.
+* Check the product name in the voice with a local transcriber or a person. If it comes out wrong, try a phonetic spelling in the spoken text only. If it is still wrong, deliver the film with music and on-screen words. A wrong name is worse than no voice.
 * Stop or resolve the music on the logo. Do not fade it out at a random bar.
 * Make two or three clearly different versions of a short stretch and let a person choose by ear before you score the whole film.
 * Meters are not ears. Always say which files no person has heard.
 
 ## What a promo shows
 
+* An idea that comes from this product, with the camera on the exact row, number or button that the line talks about. If the film would fit another product after a change of logo, the idea is missing.
+* Physical things such as a laptop, a hand or a desk as photographs, scans or good 3D models with a verified license. Shapes drawn in code look cheap beside a real interface.
 * The result, large. Code, config files and terminals tell the viewer "I could do this myself". Keep them in the documentation.
 * One call to action, on screen and in the voice. If it is a comment keyword, use a different word for each film, so replies can be traced.
 * The promise after the call to action is true on the day you post.
@@ -67,4 +84,4 @@ Each rule comes from a real frame that was rejected and then fixed. Use the list
 3. Step through consecutive frames of the fastest move. A contact sheet hides motion problems.
 4. Put the new version beside the old one, same frames.
 5. Write down the three weakest things. Fix those first.
-6. Watch once with the sound off, as a stranger would, and ask if you would send it to a friend.
+6. Give the silent film to somebody who has not seen the brief and compare their answers with it. The prompt is in `briefs.md`. Repeat this after every change of words.

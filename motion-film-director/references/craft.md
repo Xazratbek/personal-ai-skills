@@ -36,6 +36,7 @@ A telling that works: plain whole sentences, one thought at a time, and the pict
 * Letters in space are thin card with a soft contact shadow. Visible grey sides look like old word art.
 * While it is read, a line stays within a few degrees of upright. More perspective than that looks like italics.
 * Load every font before you measure text, and measure the real glyph lines.
+* The Uzbek `ʻ` touches its neighbours in wide display faces. Give it a hair of margin on both sides.
 * Check lines that bounce in at the furthest point of the bounce, not at rest. A large word that overshoots can cover the line above it for a few frames.
 
 ## Movement
@@ -44,6 +45,19 @@ A telling that works: plain whole sentences, one thought at a time, and the pict
 * Nothing stands still for more than about a second. Keep a slow camera drift with parallax between words and page while people read.
 * Motion blur belongs to fast moves. Average sub-frames with a tent weight, and keep the frames that people read sharp.
 * The closing settles until the last frame. In a promo it takes about 2.5 s, with something still moving behind it. A five-second still card loses people.
+
+## Composites from photographs
+
+* Match the light by hand: lift a dull phone photo with gamma and a warm gain per channel, and let every cut-out throw its shadow the way the background photo does.
+* A polygon mask leaves corners. Blur the mask and threshold it again, or fit a closed spline and pull it to the real edge by colour.
+* A plate shot from above can lie in a three-quarter scene when it is squashed to about 0.6 of its height. Everything lying on it gets nearly the same squash.
+* A thing that lifts off takes its plate and its shadow along. What stays behind looks like a bug.
+* Give a phone that films a 3:4 preview with black bars. It reads as a real camera and keeps the whole object in frame.
+
+## A mascot that acts
+
+* Four layers are enough: body, eyelids, mouths and one loose part. Blink every 2 to 3 s and half-shut the eyes for boredom.
+* One mascot can play both sides of an argument: wide eyes for one voice, half-asleep for the other.
 
 ## Portrait
 
@@ -54,6 +68,9 @@ A telling that works: plain whole sentences, one thought at a time, and the pict
 
 * Put a moment of near silence right before the biggest hit, and let the music drop on that hit.
 * The hit needs body between about 250 Hz and a few kHz. A phone speaker does not play the low end.
+* Music that stops dead on the punchline is stronger than music that swells. Bring it back for the last scene. Choose a piece with its own ending and count back from its last note to find where it re-enters.
+* Build a contact from two recordings, one for the skin (a wet slap) and one for the weight (a low-passed dough punch). Rotate three takes, so five landings do not sound copied.
+* Listen to or measure a library file before you choose it by title. A promising "Oud.wav" was single test notes, four seconds apart.
 * Use real materials for real events: wood, card, paper, a hand. A carpet of whooshes sounds like a template.
 * Check the product name in the voice with a local transcriber or a person. If it comes out wrong, try a phonetic spelling in the spoken text only. If it is still wrong, deliver the film with music and on-screen words. A wrong name is worse than no voice.
 * Stop or resolve the music on the logo. Do not fade it out at a random bar.
@@ -76,11 +93,13 @@ A telling that works: plain whole sentences, one thought at a time, and the pict
 * A soft 720p film on a high-density display. Export at the size it is really shown.
 * Results in the brand colour on a ground of the same colour. They disappear.
 * Text that passes on a contact sheet and is unreadable on a phone.
+* A film cut short without an error, because the render script had a fixed number of chunks. Compare the frame count with the planned length.
 
 ## A review round
 
 1. Run `review.mjs`. Read the still stretches and the loudness.
 2. Open at least four frames at full size: the first, the fastest move, the longest hold and the last.
+   Make the contact sheet at 2 to 3 frames a second. Hand-picked good moments never show a caption that touches a moving phone or comes 0.1 to 0.3 s early.
 3. Step through consecutive frames of the fastest move. A contact sheet hides motion problems.
 4. Put the new version beside the old one, same frames.
 5. Write down the three weakest things. Fix those first.

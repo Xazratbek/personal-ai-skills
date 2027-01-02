@@ -33,6 +33,8 @@ Details, sources and the extra tells are in `references/tells.md`.
 4. **Generate the whole script as one continuous take** (one request; 2–3 seeds), with word/character alignment. Line-by-line synthesis resets the melody every sentence and makes a metronome even with a premium model. Line-by-line only as a fallback for engines without long-form input (then gaps by punctuation, below).
 5. **Choose the take**: ASR match (`autojunk=False`), pace, onset ≤ 0.2 s, F0 spread, max inner pause; then check the brand/domain words and the first word specifically (`scripts/asr_check.py --expect`).
 6. **Drive the picture from the take.** Word times from the engine alignment (or ASR word timestamps) feed every scene start, caption word and SFX cue, so swapping the voice later is a re-run, not a re-edit. Map spoken forms to caption forms explicitly (`"300 000" ↔ "uch yuz ming"`, `"30" ↔ "o'ttiz"`, `"brand.uz" ↔ "brand nuqta uz"`).
+   No timestamps from the engine: `scripts/align_words.py` gets them from the audio and the text (mind the licence note inside). To give the picture or a joke more time, change only the silence between phrases with `scripts/set_pauses.py`; it moves the word times too.
+   **One sentence has to change after approval:** generate only that sentence with the same voice and direction, match its level to the sentence it replaces, and join it inside the pause. The rest of the approved take stays untouched.
 7. **Post-process only what needs it.** A premium continuous take: one soxr resample, nothing else — no EQ chain, no pause tightening. Raw local/cheap engines: the gentle studio chain in `references/mix-chain.md`. Never speed variation, never fake breaths.
 8. **Mix:** VO is king. Music ducked so it sits **≥ 15 dB under the voice while words are spoken** (measure it: RMS of VO vs music over voiced samples), back up between sentences; SFX on real on-screen events — tonal and soft (mallet notes in key, wood taps, soft thumps), not a noise whoosh on every transition; constant low room tone; −14 LUFS integrated, true peak ≤ −1 dBTP (−1.5 for safety through AAC). Loudness normalisation must not squash the voice (two-pass linear loudnorm, no brick-wall limiter driving).
 9. **QA gate** (`references/qa-checklist.md`) — report pass/fail honestly and name what nobody has listened to yet.
@@ -47,12 +49,21 @@ Field notes from an Uzbek batch (ElevenLabs `eleven_v4`, native library voices):
 - **Check the API key and credit balance before you plan a re-voice** (one cheap call); if the key fails, say so at once and carry on with voice-independent work instead of discovering it at the end.
 - Library voices for smaller languages are few (Uzbek: male only, 107–123 wpm): accept a slower pace instead of time-stretching, and write shorter lines.
 
+## Spoken Uzbek
+A grammatically correct sentence still sounds read aloud until it has the small words people really use.
+- **"Qancha", not "necha", for amounts:** "qancha kaloriya". "Necha" is for things you count: "necha kishi", "necha kapgir".
+- **Particles carry the tone:** "-chi?", "-ku!", "-da", "-a?", "ekan", "E,", "Voy,", "Mayli,". "Somsa-chi?" instead of "Somsada qancha kaloriya bor?"; "Bir burdagina-ku!" instead of "Bu juda kam".
+- **The "-ibdi" past for something just discovered:** "Sanab ham beribdi: uchta", "buni norin deb oʻylabdi".
+- **Requests as to a friend:** "Rasmga oling-da, yuboring", "Tanlab turing-chi".
+
 ## When synthetic is not enough
 Measured cleanliness is not naturalness. In a real batch, a clean local clone (Qwen3-TTS 0.6B on CPU, flatness 0.008, F0 SD 4.7, 142 wpm, ASR 1.0) was still rejected by the listener for **intonation and pacing**: per-line generation resets the melody every sentence, and a designed (synthetic) reference carries its own slow, announcer-like delivery into every clone. If the listener says it still sounds AI-made:
 - Prefer a **human read**: hire a native voice actor (Kwork/Fiverr/Voice123) with a brief (lines, mood per video, pace, pronunciation, dry 48 kHz WAV, one file per line), then ingest, trim and time captions from ASR. This is the most reliable anti-slop voice.
 - Or a **licensed premium voice** (e.g. ElevenLabs Voice Library — actors who consented and are paid).
 - **Never** take or clone a real person's voice found online (YouTube, podcasts, open ASR datasets like Common Voice) for marketing: they did not consent to being cloned into ads.
 - If staying synthetic: generate a whole video's script in one pass (continuous prosody) instead of line by line, and clone from a real consenting human reference rather than a designed voice.
+
+Dialogue, or a second voice from another room: `references/dialogue.md`.
 
 ## Hard rules
 - **Get a human listen on one finished line before batch-rendering videos.** Wait for the answer; do not start the final render "in the meantime" (voice-independent work — captures, sprites, layouts, draft renders for motion QA — is fine and keeps the wait cheap).

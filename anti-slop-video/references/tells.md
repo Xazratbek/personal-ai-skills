@@ -16,4 +16,6 @@ Sources: [Opus — 12 tells of AI video](https://www.opus.pro/blog/ai-slop-aesth
 | Gibberish in-scene text | Signs/logos that look like text | Use real captured UI; keep in-scene text minimal and real |
 | Hands/faces morphing | Extra fingers, melting faces | Never synthesize them; use real stock footage/photos or keep out of frame |
 | Text as a crutch | Words carry the message, visuals are filler | Visuals demonstrate; text supports |
+| Badge and button dressing | Rounded pills, capsule buttons, tags and code-drawn leaves around the message | Plain type on the picture; objects cut from real photos |
+| Dash slogans | "X — Y" lines in every caption | A whole spoken sentence |
 | Over-polished sterility | Perfect, airbrushed, no texture | Film grain, slight imperfection, human presence |

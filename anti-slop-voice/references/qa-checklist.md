@@ -8,6 +8,8 @@ Run `python scripts/voice_qc.py --json lines.json` on the final processed lines 
 3. Spectral flatness ≤ 0.03 on voiced speech (> 0.045 = audible buzz → change engine, don't EQ it away).
 4. F0 spread ≥ 2.5 semitones SD (lively ad read ≈ 4–6).
 
+4a. Several speakers: median F0 measured per voice, and every pair differs in at least two of pitch, pace, distance, position.
+
 ## B. Pace & rhythm
 5. Speech rate inside the window (Russian 3.6–6.6 syl/s; Reels target ≈ 150–170 wpm).
 6. No inner pause > 0.45 s unless it is a deliberate dramatic beat written in the script.

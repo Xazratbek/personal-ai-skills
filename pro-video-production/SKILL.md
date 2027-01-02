@@ -105,6 +105,7 @@ Keep one table per project: every font, photo, device frame, map, music track, S
 - `references/voice.md` — engine selection, measured engine notes, continuous-take recipe (ElevenLabs example), tags, QC metrics.
 - `references/qa-gate.md` — pre-delivery checklist.
 - `references/tells.md` — research-backed list of AI-slop tells with sources.
+- `references/app-capture.md` — recording a real app frame by frame with a stepped clock, event list for the edit, motion blur only where the frame moves.
 - `references/spec-ad.md` — spec-ad brief template and standing rules (60 fps, 16:9 + 9:16, real assets, code music, dense SFX, end card).
 - `references/music-in-code.md` — recipe for original music in numpy/scipy, arranged to the cue list, with ducking checks.
 - `scripts/lint_copy.py` — script linter (banned phrases, duplicate openers/endings, metronome lines, missing specifics).

@@ -37,4 +37,6 @@ Only if tempo really must change (and ≤ 6 %): prepend `rubberband=tempo=1.04:p
 - Music bed −9 dB pre-duck and a further duck keyed by the VO so the bed ends up **≥ 15 dB under the voice while words are spoken** (measure VO vs music RMS over voiced samples; 10–12 dB was not enough under a busy code-made groove) (attack ≈ 50 ms, release ≈ 400 ms); fade in 0.8 s, fade out 1.6 s.
 - Room tone −40…−46 dB constant under everything — kills "digital silence" between lines.
 - SFX (tap, whoosh, chime) on real on-screen events, whoosh starts ~250 ms before the cut, taps ~50 ms before the visual press.
+- A recorded ambience (a real kitchen) instead of synthetic room tone sits lower: −54…−56 dB RMS was enough to avoid digital silence.
+- Real foley peaks between −13 and −20 dBFS under a voice at about −20 dB RMS; only the main hit goes higher (−9).
 - Check on a phone speaker: every word intelligible with music on.

@@ -24,12 +24,15 @@ Why these rules exist: generators drift to the most common pattern in their trai
 - The closing line is different in every video of a batch (same CTA info, different words and rhythm). Identical endings are the loudest template tell.
 - Banned hype/filler (any language): revolutionary, unique, innovative, best, incredible, game-changing, ecosystem, seamless, unlock, "in today's fast-paced world"; Russian: революционный, уникальный, инновационный, лучший, невероятный, прорыв, экосистема; Uzbek: noyob, ajoyib (as filler), eng yaxshi. State a checkable fact instead.
 - Mix sentence lengths. Short fragments, a question, one long line. Equal-length lines = metronome.
+- No slogan built on a dash ("Your lunch — counted", "Calories — in a second"). Say it as a sentence somebody would say.
+- The call to action is an object from the story, not a button, and the demo shows what the product really answered, a miss included. Patterns and examples: `references/concepts.md`.
 
 **Visuals** — slop is the default aesthetic.
 - No purple/violet→blue gradients, blurred glow blobs, cyan-on-dark, glassmorphism pills, gradient text, emoji in headlines, three-icon feature grids, everything centered. Use a brand-specific palette chosen for a reason (a city, a culture, the product), flat colour fields, bold geometric shapes, hard-offset shadows, film grain, asymmetric layouts.
 - Fonts: pick for the language (Cyrillic/Latin-ext coverage) and character; avoid unconsidered defaults. One display face + one accent face is plenty. Real hierarchy: huge/small contrast, tight tracking on headlines.
 - Show the real product (actual UI captured at device resolution, real route/map data) instead of redrawn rectangles; use real photography for people (licensed stock/own shoots). Never generate faces/hands. Avoid in-scene gibberish text.
 - Each video of a batch gets its own dominant colour and layout (device position/angle, camera path) inside one consistent system.
+- No pill badges, capsule buttons or rounded tags as decoration, and no clip art drawn in code (leaves, food, hands). Cut the object out of a real photo, or leave it out.
 
 **Motion** — slop is mathematically smooth.
 - Weight and imperfection: anticipation, overshoot, settle; organic hand-held drift from several incommensurate sine frequencies; varied stagger and easing; camera moves that differ scene to scene and are motivated by what appears on screen. Camera and elements do not move on the same beat everywhere.
@@ -82,6 +85,7 @@ Why these rules exist: generators drift to the most common pattern in their trai
 **Ask, don't assume, what the ending says** — the domain/brand on the end card must be the one the client wants (an umbrella brand vs. a sub-product domain), and the CTA must match how sign-up really works (application vs. self sign-up).
 
 ## Reference files
+- `references/concepts.md` — read before writing a product Reel: calls to action built from real objects, honest demos, borrowing a viral format without copying it.
 - `references/tells.md` — the research-backed list of slop tells with sources; read it when you need to explain a rule to the user or add a new one.
 - `references/qa-checklist.md` — the pass/fail gate to run before every delivery (copy it into your reply as a table with ✓/✗ per item).
 - `../pro-video-production/scripts/motion_qa.py` — frame-difference check for dead frames (> 0.5 s) and jumps; run on every render.

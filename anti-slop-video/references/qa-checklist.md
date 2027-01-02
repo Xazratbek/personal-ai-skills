@@ -9,6 +9,9 @@ Run `python scripts/lint_copy.py <scripts>` first. Then go through every item fo
 4. Closing line unique in the batch; CTA info present (link in profile/description) and bot/brand name not spoken if forbidden.
 5. Sentence lengths vary (linter: not metronomic); hard-to-read words have phonetic spoken spellings.
 
+5a. Story, hook and last frame compared with every other video of the batch, including unfinished ones.
+5b. The sign or word in the CTA is built from an object of this story, and no other video uses that object.
+
 ## B. Look
 6. No purple/violet→blue gradient, glow blobs, glassmorphism, gradient text, emoji headline, centred-everything layout.
 7. Palette/type are brand- or place-specific and differ per video inside one system; device/layout/angle differ from the previous video.
@@ -32,4 +35,5 @@ Run `python scripts/lint_copy.py <scripts>` first. Then go through every item fo
 
 ## E. Honesty
 17. Anything simulated/sample on screen is disclosed in the caption/description.
+17a. Product answers on screen are the recorded ones, for the same crop that is shown; raw answer and date stored with the video.
 18. State what you could not verify (e.g. you cannot hear audio) and ask one outside viewer: "Does anything look fake or AI-made?"

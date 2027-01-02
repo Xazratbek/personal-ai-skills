@@ -29,3 +29,10 @@ Notes
 - `POST /v1/text-to-speech/{id}/with-timestamps` returns per-character alignment (tags and combining marks included) — use it for word timing.
 - Music API (`/v1/music`, composition plan): every section ≥ 3000 ms or HTTP 422; returns the plan's length ± 0.1 s; analyse energy before trusting the section map.
 - Scribe STT (`/v1/speech-to-text`, `scribe_v1`, `language_code=uzb|rus`) is a good wrong-word check, a poor accent check.
+
+## Gemini TTS (cloud, free tier), 2027-01, Uzbek
+- Voices can be designed from a text description and reused by ID, and the result was approved for Uzbek Reels. A designed voice also worked in the lighter sibling of the model it was made for; designing a voice there did not.
+- The free tier allowed 10 requests a day per model and 3 a minute, shared by everyone on the key. Plan the takes before the first request. A retry loop written for "3 a minute" hides the daily refusal: read the error text and stop when it says "per day".
+- Read the provider's terms before a voice made on a free tier goes into a paid ad.
+- No word times in the answer: use `scripts/align_words.py`.
+- `urllib` sometimes hung for minutes on a request that `curl` finished in five seconds. Put a hard time limit on the whole call, with any client.
